@@ -1,0 +1,248 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Urbangear Rentals — Camera & Audio Gear in Guwahati</title>
+  <meta name="description" content="Affordable camera and audio gear rentals in Guwahati. Easy pickup, tested equipment. Book via WhatsApp." />
+  <style>
+    :root{--accent:#0f766e;--bg:#f8fafc;--card:#ffffff;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+    header{background:linear-gradient(90deg,#ffffff, #f1f5f9);border-bottom:1px solid #e6eef6;padding:18px 20px;position:sticky;top:0;z-index:20}
+    .container{max-width:980px;margin:0 auto;padding:20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{font-weight:700;color:var(--accent)}
+    .menu{display:flex;gap:12px}
+    .menu a{color:inherit;text-decoration:none;padding:8px 10px;border-radius:8px}
+    .menu a:hover{background:#eef2f6}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}.hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;padding:40px 0}
+.hero h1{margin:0;font-size:28px}
+.hero p{color:var(--muted);margin:12px 0 18px}
+.items-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+
+.card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.04);border:1px solid #edf2f7}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.card h3{margin:10px 0 6px;font-size:16px}
+.price{font-weight:700}
+.muted{color:var(--muted);font-size:14px}
+
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}
+.why .col{background:var(--card);padding:14px;border-radius:10px;text-align:center}
+
+footer{padding:18px 0;color:var(--muted);border-top:1px solid #eef2f6;margin-top:28px}
+
+/* Items page */
+.item-detail{display:flex;gap:18px;align-items:flex-start}
+.item-detail img{width:320px;height:220px;object-fit:cover;border-radius:10px}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1fr 320px;gap:18px}
+.field{margin-bottom:10px}
+.small{font-size:14px;color:var(--muted)}
+
+/* responsive */
+@media (max-width:880px){.hero{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.why{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:420px){.hero{padding:20px 0}.items-grid{grid-template-columns:repeat(1,1fr)}}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Urbangear Rentals</div>
+      <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#items">Items</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Urbangear!%20I%20want%20to%20book%20gear">WhatsApp Book Now</a>
+      </nav>
+    </div>
+  </header>  <main class="container"><!-- HOME -->
+<section id="home" class="hero">
+  <div>
+    <h1>Affordable Camera & Audio Gear Rentals in Guwahati</h1>
+    <p>High-quality equipment for creators, vloggers, students & freelancers. Easy pickup, clean gear, and fully tested.</p>
+    <a class="btn" href="#items">View Items</a>
+
+    <div style="margin-top:22px">
+      <h3 style="margin:0 0 8px">Featured Gear</h3>
+      <div class="items-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519183071298-a2962be90b95?w=800&q=60" alt="Osmo Action">
+          <h3>Osmo Action 5 Pro</h3>
+          <div class="muted">Small, lightweight and perfect for travel vlogs.</div>
+          <div style="margin-top:8px" class="price">₹500/day</div>
+          <div style="margin-top:10px"><a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20Osmo%20Action%205%20Pro">Rent Now</a></div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526178613330-6f5c8a5f6d14?w=800&q=60" alt="AT2020USB">
+          <h3>Audio-Technica AT2020USB+</h3>
+          <div class="muted">Studio-quality mic for podcasts, music, & voiceovers.</div>
+          <div style="margin-top:8px" class="price">₹400/day</div>
+          <div style="margin-top:10px"><a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20AT2020USB%2B">Rent Now</a></div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519985176271-adb1088fa94c?w=800&q=60" alt="Headphones">
+          <h3>ATH-M20x Headphones</h3>
+          <div class="muted">Accurate sound for editing & mixing.</div>
+          <div style="margin-top:8px" class="price">₹200/day</div>
+          <div style="margin-top:10px"><a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20ATH-M20x">Rent Now</a></div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+
+  <aside class="card" style="align-self:start">
+    <h3 style="margin-top:0">Why Rent From Us?</h3>
+    <ul style="padding-left:16px;color:var(--muted)">
+      <li>Affordable rates that fit every creator's budget</li>
+      <li>Clean & tested gear before every rental</li>
+      <li>Flexible pickup points within Guwahati</li>
+      <li>Fast booking via WhatsApp</li>
+    </ul>
+    <div style="margin-top:12px"><a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Urbangear!%20I%20want%20to%20book%20gear">Book on WhatsApp</a></div>
+  </aside>
+</section>
+
+<!-- ITEMS -->
+<section id="items" style="margin-top:26px">
+  <h2>Our Rental Gear</h2>
+  <p class="small">Clean. Simple. Affordable.</p>
+
+  <div style="margin-top:12px" class="items-grid">
+
+    <!-- Item 1 -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b?w=900&q=60" alt="Osmo Action 5 Pro">
+      <h3>Osmo Action 5 Pro</h3>
+      <div class="muted">Ideal for travel vlogging, POV shots</div>
+      <p class="price">₹500/day • Deposit: ₹2,000</p>
+      <p class="small">Includes: Camera, Battery, Charger</p>
+      <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20Osmo%20Action%205%20Pro">Book on WhatsApp</a>
+    </article>
+
+    <!-- Item 2 -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1517855975030-0b9675b3f4f3?w=900&q=60" alt="AT2020USB">
+      <h3>Audio-Technica AT2020USB+</h3>
+      <div class="muted">Ideal for podcasting, recording, streaming</div>
+      <p class="price">₹400/day • Deposit: ₹1,500</p>
+      <p class="small">Includes: Mic, Stand, USB Cable</p>
+      <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20AT2020USB%2B">Book on WhatsApp</a>
+    </article>
+
+    <!-- Item 3 -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1511376777868-611b54f68947?w=900&q=60" alt="Headphones">
+      <h3>ATH-M20x Headphones</h3>
+      <div class="muted">Ideal for monitoring, editing, mixing</div>
+      <p class="price">₹200/day • Deposit: ₹800</p>
+      <p class="small">Includes: Headphones + Case</p>
+      <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20ATH-M20x">Book on WhatsApp</a>
+    </article>
+
+    <!-- Item 4 -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1517586979030-3c3b7b6b6b6b?w=900&q=60" alt="Wireless Mic">
+      <h3>Portronics Dash 7 Wireless Mic</h3>
+      <div class="muted">Ideal for interviews & outdoor recordings</div>
+      <p class="price">₹200/day • Deposit: ₹700</p>
+      <p class="small">Includes: Receiver, Transmitter, Case</p>
+      <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20Portronics%20Dash%207">Book on WhatsApp</a>
+    </article>
+
+  </div>
+
+  <!-- Bundle deals -->
+  <div style="margin-top:22px">
+    <h3>Bundle Deals</h3>
+    <div class="items-grid" style="margin-top:10px">
+      <article class="card">
+        <h3>Vlogging Kit</h3>
+        <div class="muted">Osmo Action 5 Pro + Dash 7 Mic</div>
+        <p class="price">₹650/day</p>
+        <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20Vlogging%20Kit">Book Bundle</a>
+      </article>
+
+      <article class="card">
+        <h3>Podcast Kit</h3>
+        <div class="muted">AT2020USB+ + ATH-M20x</div>
+        <p class="price">₹500/day</p>
+        <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20book%20the%20Podcast%20Kit">Book Bundle</a>
+      </article>
+    </div>
+  </div>
+
+  <!-- Notes -->
+  <div style="margin-top:18px" class="card">
+    <strong>Rental Notes:</strong>
+    <ul style="margin:8px 0 0 18px;color:var(--muted)">
+      <li>Valid ID proof required at pickup</li>
+      <li>Refundable security deposit (amount listed per item)</li>
+      <li>Items checked at pickup & return — deposit refunded after condition check</li>
+    </ul>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="margin-top:26px">
+  <h2>Contact & Booking</h2>
+  <p class="small">Fastest way to rent is via WhatsApp. Message us and we'll confirm availability.</p>
+
+  <div class="contact" style="margin-top:12px">
+    <div>
+      <div class="card">
+        <h3>Book Instantly on WhatsApp</h3>
+        <p class="small">Tap the button and send: "Hi Urbangear! I want to book [item name]"
+        </p>
+        <p style="margin-top:12px"><a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Urbangear!%20I%20want%20to%20book%20gear">Chat on WhatsApp</a></p>
+
+        <div style="margin-top:12px">
+          <p class="small"><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+          <p class="small"><strong>Email:</strong> hello@urbangear.example (optional)</p>
+          <p class="small"><strong>Pickup area:</strong> Basistha / Beltola / Guwahati (Exact location shared after booking)</p>
+          <p class="small"><strong>Hours:</strong> Daily 9 AM – 8 PM (pickup timings flexible with prior message)</p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="card">
+      <h3>Requirements</h3>
+      <ul style="color:var(--muted);margin:8px 0 0 18px">
+        <li>Government ID proof at pickup</li>
+        <li>Refundable deposit as listed</li>
+        <li>Items to be returned in same condition</li>
+      </ul>
+
+      <div style="margin-top:12px"><a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Urbangear!%20I%20have%20a%20question">Message Us</a></div>
+    </aside>
+  </div>
+
+</section>
+
+<footer style="margin-top:36px">
+  <div class="container" style="padding:0">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+      <div>Urbangear Rentals © 2025 • Guwahati</div>
+      <div class="small">ID proof required • Deposits refundable after inspection</div>
+    </div>
+  </div>
+</footer>
+
+  </main>  <script>
+    // Simple smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const href=a.getAttribute('href');
+        if(href.startsWith('#')){e.preventDefault();document.querySelector(href).scrollIntoView({behavior:'smooth'});}    
+      });
+    });
+  </script></body>
+</html>
